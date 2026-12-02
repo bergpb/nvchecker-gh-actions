@@ -48,15 +48,15 @@
       "creation_time": "2026-08-30T08:24:15Z"
     },
     "ansible": {
-      "version": "15.0.0",
-      "url": "https://pypi.org/project/ansible/15.0.0/",
-      "creation_time": "2026-11-17T17:42:04.303898Z"
+      "version": "15.1.0",
+      "url": "https://pypi.org/project/ansible/15.1.0/",
+      "creation_time": "2026-12-01T21:50:24.011195Z"
     },
     "argocd": {
-      "version": "v3.6.3",
-      "gitref": "refs/tags/v3.6.3",
-      "url": "https://github.com/argoproj/argo-cd/releases/tag/v3.6.3",
-      "creation_time": "2026-11-24T16:53:09Z"
+      "version": "v3.6.4",
+      "gitref": "refs/tags/v3.6.4",
+      "url": "https://github.com/argoproj/argo-cd/releases/tag/v3.6.4",
+      "creation_time": "2026-12-02T02:45:06Z"
     },
     "awx": {
       "version": "24.6.1",
@@ -223,10 +223,10 @@
       "creation_time": "2026-11-23T20:48:39Z"
     },
     "homepage": {
-      "version": "v2.8.0",
-      "gitref": "refs/tags/v2.8.0",
-      "url": "https://github.com/gethomepage/homepage/releases/tag/v2.8.0",
-      "creation_time": "2026-11-11T22:13:34Z"
+      "version": "v2.9.0",
+      "gitref": "refs/tags/v2.9.0",
+      "url": "https://github.com/gethomepage/homepage/releases/tag/v2.9.0",
+      "creation_time": "2026-12-02T04:17:43Z"
     },
     "insomnia": {
       "version": "core@13.5.0",
