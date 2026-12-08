@@ -217,10 +217,10 @@
       "creation_time": "2026-12-05T09:40:38Z"
     },
     "home-assistant": {
-      "version": "2026.12.0",
-      "gitref": "refs/tags/2026.12.0",
-      "url": "https://github.com/home-assistant/core/releases/tag/2026.12.0",
-      "creation_time": "2026-12-02T18:57:16Z"
+      "version": "2026.12.1",
+      "gitref": "refs/tags/2026.12.1",
+      "url": "https://github.com/home-assistant/core/releases/tag/2026.12.1",
+      "creation_time": "2026-12-07T18:38:25Z"
     },
     "homepage": {
       "version": "v2.9.1",
