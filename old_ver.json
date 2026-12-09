@@ -348,10 +348,10 @@
       "creation_time": "2026-11-19T20:29:54Z"
     },
     "pulumi": {
-      "version": "v3.279.0",
-      "gitref": "refs/tags/v3.279.0",
-      "url": "https://github.com/pulumi/pulumi/releases/tag/v3.279.0",
-      "creation_time": "2026-12-02T13:25:02Z"
+      "version": "v3.280.0",
+      "gitref": "refs/tags/v3.280.0",
+      "url": "https://github.com/pulumi/pulumi/releases/tag/v3.280.0",
+      "creation_time": "2026-12-09T13:39:00Z"
     },
     "qBittorrent": {
       "version": "release-5.3.1",
