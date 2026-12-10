@@ -53,10 +53,10 @@
       "creation_time": "2026-12-01T21:50:24.011195Z"
     },
     "argocd": {
-      "version": "v3.6.4",
-      "gitref": "refs/tags/v3.6.4",
-      "url": "https://github.com/argoproj/argo-cd/releases/tag/v3.6.4",
-      "creation_time": "2026-12-02T02:45:06Z"
+      "version": "v3.6.6",
+      "gitref": "refs/tags/v3.6.6",
+      "url": "https://github.com/argoproj/argo-cd/releases/tag/v3.6.6",
+      "creation_time": "2026-12-10T00:04:47Z"
     },
     "awx": {
       "version": "24.6.1",
@@ -324,10 +324,10 @@
       "creation_time": "2026-06-03T21:34:15Z"
     },
     "portainer": {
-      "version": "2.45.4",
-      "gitref": "refs/tags/2.45.4",
-      "url": "https://github.com/portainer/portainer/releases/tag/2.45.4",
-      "creation_time": "2026-11-18T20:13:36Z"
+      "version": "2.45.5",
+      "gitref": "refs/tags/2.45.5",
+      "url": "https://github.com/portainer/portainer/releases/tag/2.45.5",
+      "creation_time": "2026-12-09T22:56:14Z"
     },
     "prometheus": {
       "version": "v3.16.0",
