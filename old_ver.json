@@ -135,10 +135,10 @@
       "creation_time": "2026-12-02T12:54:11.868432Z"
     },
     "docker-cli": {
-      "version": "v29.10.1",
-      "gitref": "refs/tags/v29.10.1",
-      "revision": "b7c63747a1eab0165313e0c51c25afd82b3e0409",
-      "url": "https://github.com/docker/cli/releases/tag/v29.10.1"
+      "version": "v29.10.2",
+      "gitref": "refs/tags/v29.10.2",
+      "revision": "42ad5c956ce3ebbe392c6a620d9efd72fe7ec15f",
+      "url": "https://github.com/docker/cli/releases/tag/v29.10.2"
     },
     "dockhand": {
       "version": "v1.0.61",
@@ -147,9 +147,9 @@
       "creation_time": "2026-12-10T13:11:42Z"
     },
     "fastapi": {
-      "version": "0.166.0",
-      "url": "https://pypi.org/project/fastapi/0.166.0/",
-      "creation_time": "2026-12-09T00:21:13.262101Z"
+      "version": "0.167.0",
+      "url": "https://pypi.org/project/fastapi/0.167.0/",
+      "creation_time": "2026-12-10T18:07:17.745893Z"
     },
     "fd": {
       "version": "v10.5.2",
@@ -217,16 +217,16 @@
       "creation_time": "2026-12-05T09:40:38Z"
     },
     "home-assistant": {
-      "version": "2026.12.1",
-      "gitref": "refs/tags/2026.12.1",
-      "url": "https://github.com/home-assistant/core/releases/tag/2026.12.1",
-      "creation_time": "2026-12-07T18:38:25Z"
+      "version": "2026.12.2",
+      "gitref": "refs/tags/2026.12.2",
+      "url": "https://github.com/home-assistant/core/releases/tag/2026.12.2",
+      "creation_time": "2026-12-10T20:30:43Z"
     },
     "homepage": {
-      "version": "v2.9.1",
-      "gitref": "refs/tags/v2.9.1",
-      "url": "https://github.com/gethomepage/homepage/releases/tag/v2.9.1",
-      "creation_time": "2026-12-02T16:36:34Z"
+      "version": "v2.10.0",
+      "gitref": "refs/tags/v2.10.0",
+      "url": "https://github.com/gethomepage/homepage/releases/tag/v2.10.0",
+      "creation_time": "2026-12-11T02:18:44Z"
     },
     "insomnia": {
       "version": "core@13.5.0",
@@ -330,10 +330,10 @@
       "creation_time": "2026-12-09T22:56:14Z"
     },
     "prometheus": {
-      "version": "v3.16.0",
-      "gitref": "refs/tags/v3.16.0",
-      "url": "https://github.com/prometheus/prometheus/releases/tag/v3.16.0",
-      "creation_time": "2026-11-05T16:06:52Z"
+      "version": "v3.17.0",
+      "gitref": "refs/tags/v3.17.0",
+      "url": "https://github.com/prometheus/prometheus/releases/tag/v3.17.0",
+      "creation_time": "2026-12-11T09:08:54Z"
     },
     "prometheus-blackbox_exporter": {
       "version": "v0.30.0",
@@ -372,10 +372,10 @@
       "creation_time": "2026-11-18T00:29:50Z"
     },
     "simpleui": {
-      "version": "3.1.1",
-      "gitref": "refs/tags/3.1.1",
-      "url": "https://github.com/doctorhetfield-cmd/simpleui.koplugin/releases/tag/3.1.1",
-      "creation_time": "2026-11-27T09:03:35Z"
+      "version": "3.2.0",
+      "gitref": "refs/tags/3.2.0",
+      "url": "https://github.com/doctorhetfield-cmd/simpleui.koplugin/releases/tag/3.2.0",
+      "creation_time": "2026-12-10T16:33:43Z"
     },
     "skopeo": {
       "version": "v1.25.2",
@@ -413,10 +413,10 @@
       "creation_time": "2026-12-02T19:30:18.087722Z"
     },
     "traefik": {
-      "version": "v3.8.1",
-      "gitref": "refs/tags/v3.8.1",
-      "url": "https://github.com/traefik/traefik/releases/tag/v3.8.1",
-      "creation_time": "2026-12-07T07:47:04Z"
+      "version": "v3.8.2",
+      "gitref": "refs/tags/v3.8.2",
+      "url": "https://github.com/traefik/traefik/releases/tag/v3.8.2",
+      "creation_time": "2026-12-10T17:54:55Z"
     },
     "umami": {
       "version": "v3.5.1",
