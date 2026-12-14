@@ -77,10 +77,10 @@
       "creation_time": "2026-11-28T07:21:06Z"
     },
     "bazarr": {
-      "version": "v1.6.2",
-      "gitref": "refs/tags/v1.6.2",
-      "url": "https://github.com/morpheus65535/bazarr/releases/tag/v1.6.2",
-      "creation_time": "2026-09-26T01:37:28Z"
+      "version": "v1.6.3",
+      "gitref": "refs/tags/v1.6.3",
+      "url": "https://github.com/morpheus65535/bazarr/releases/tag/v1.6.3",
+      "creation_time": "2026-12-13T13:07:11Z"
     },
     "beszel": {
       "version": "v0.21.2",
@@ -147,9 +147,9 @@
       "creation_time": "2026-12-10T13:11:42Z"
     },
     "fastapi": {
-      "version": "0.167.0",
-      "url": "https://pypi.org/project/fastapi/0.167.0/",
-      "creation_time": "2026-12-10T18:07:17.745893Z"
+      "version": "0.168.0",
+      "url": "https://pypi.org/project/fastapi/0.168.0/",
+      "creation_time": "2026-12-11T22:46:15.920035Z"
     },
     "fd": {
       "version": "v10.5.2",
