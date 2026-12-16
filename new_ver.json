@@ -53,10 +53,10 @@
       "creation_time": "2026-12-01T21:50:24.011195Z"
     },
     "argocd": {
-      "version": "v3.6.6",
-      "gitref": "refs/tags/v3.6.6",
-      "url": "https://github.com/argoproj/argo-cd/releases/tag/v3.6.6",
-      "creation_time": "2026-12-10T00:04:47Z"
+      "version": "v3.6.7",
+      "gitref": "refs/tags/v3.6.7",
+      "url": "https://github.com/argoproj/argo-cd/releases/tag/v3.6.7",
+      "creation_time": "2026-12-15T17:59:32Z"
     },
     "awx": {
       "version": "24.6.1",
@@ -360,10 +360,10 @@
       "url": "https://github.com/qbittorrent/qBittorrent/releases/tag/release-5.3.1"
     },
     "semaphore": {
-      "version": "v2.20.23",
-      "gitref": "refs/tags/v2.20.23",
-      "url": "https://github.com/semaphoreui/semaphore/releases/tag/v2.20.23",
-      "creation_time": "2026-11-10T08:04:07Z"
+      "version": "v2.20.26",
+      "gitref": "refs/tags/v2.20.26",
+      "url": "https://github.com/semaphoreui/semaphore/releases/tag/v2.20.26",
+      "creation_time": "2026-12-16T10:31:26Z"
     },
     "sentry": {
       "version": "26.11.0",
