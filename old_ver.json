@@ -147,9 +147,9 @@
       "creation_time": "2026-12-10T13:11:42Z"
     },
     "fastapi": {
-      "version": "0.168.2",
-      "url": "https://pypi.org/project/fastapi/0.168.2/",
-      "creation_time": "2026-12-17T15:18:24.110175Z"
+      "version": "0.168.3",
+      "url": "https://pypi.org/project/fastapi/0.168.3/",
+      "creation_time": "2026-12-17T21:44:05.508847Z"
     },
     "fd": {
       "version": "v10.5.2",
