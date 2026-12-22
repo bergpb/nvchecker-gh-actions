@@ -193,10 +193,10 @@
       "creation_time": "2026-12-04T20:38:31Z"
     },
     "grafana": {
-      "version": "v13.4.0",
-      "gitref": "refs/tags/v13.4.0",
-      "url": "https://github.com/grafana/grafana/releases/tag/v13.4.0",
-      "creation_time": "2026-12-08T15:30:18Z"
+      "version": "v13.4.1",
+      "gitref": "refs/tags/v13.4.1",
+      "url": "https://github.com/grafana/grafana/releases/tag/v13.4.1",
+      "creation_time": "2026-12-22T14:37:00Z"
     },
     "hatch": {
       "version": "hatch-v1.18.2",
@@ -205,10 +205,10 @@
       "creation_time": "2026-10-28T02:40:34Z"
     },
     "headscale": {
-      "version": "v0.29.8",
-      "gitref": "refs/tags/v0.29.8",
-      "url": "https://github.com/juanfont/headscale/releases/tag/v0.29.8",
-      "creation_time": "2026-11-26T16:15:18Z"
+      "version": "v0.29.9",
+      "gitref": "refs/tags/v0.29.9",
+      "url": "https://github.com/juanfont/headscale/releases/tag/v0.29.9",
+      "creation_time": "2026-12-22T13:08:40Z"
     },
     "homarr": {
       "version": "v2.17.1",
@@ -223,10 +223,10 @@
       "creation_time": "2026-12-19T21:13:25Z"
     },
     "homepage": {
-      "version": "v2.10.0",
-      "gitref": "refs/tags/v2.10.0",
-      "url": "https://github.com/gethomepage/homepage/releases/tag/v2.10.0",
-      "creation_time": "2026-12-11T02:18:44Z"
+      "version": "v2.11.0",
+      "gitref": "refs/tags/v2.11.0",
+      "url": "https://github.com/gethomepage/homepage/releases/tag/v2.11.0",
+      "creation_time": "2026-12-22T14:02:47Z"
     },
     "insomnia": {
       "version": "core@13.5.0",
