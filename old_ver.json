@@ -163,10 +163,10 @@
       "creation_time": "2026-02-19T05:00:56.027585Z"
     },
     "free-my-tv": {
-      "version": "v2.0.0",
-      "gitref": "refs/tags/v2.0.0",
-      "url": "https://github.com/simbasjungles/free-my-tv/releases/tag/v2.0.0",
-      "creation_time": "2026-12-03T06:13:52Z"
+      "version": "v2.1.0",
+      "gitref": "refs/tags/v2.1.0",
+      "url": "https://github.com/simbasjungles/free-my-tv/releases/tag/v2.1.0",
+      "creation_time": "2026-12-22T05:42:07Z"
     },
     "freshrss": {
       "version": "1.31.0",
