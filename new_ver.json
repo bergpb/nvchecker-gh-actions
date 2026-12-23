@@ -270,10 +270,10 @@
       "creation_time": "2026-04-19T02:54:16Z"
     },
     "linkwarden": {
-      "version": "v2.17.0",
-      "gitref": "refs/tags/v2.17.0",
-      "url": "https://github.com/linkwarden/linkwarden/releases/tag/v2.17.0",
-      "creation_time": "2026-11-10T18:30:29Z"
+      "version": "v2.18.0",
+      "gitref": "refs/tags/v2.18.0",
+      "url": "https://github.com/linkwarden/linkwarden/releases/tag/v2.18.0",
+      "creation_time": "2026-12-22T16:05:48Z"
     },
     "lunasea": {
       "version": "v11.0.0",
@@ -348,10 +348,10 @@
       "creation_time": "2026-11-19T20:29:54Z"
     },
     "pulumi": {
-      "version": "v3.282.0",
-      "gitref": "refs/tags/v3.282.0",
-      "url": "https://github.com/pulumi/pulumi/releases/tag/v3.282.0",
-      "creation_time": "2026-12-20T15:23:55Z"
+      "version": "v3.283.0",
+      "gitref": "refs/tags/v3.283.0",
+      "url": "https://github.com/pulumi/pulumi/releases/tag/v3.283.0",
+      "creation_time": "2026-12-23T03:22:51Z"
     },
     "qBittorrent": {
       "version": "release-5.3.1",
@@ -366,10 +366,10 @@
       "creation_time": "2026-12-16T10:31:26Z"
     },
     "sentry": {
-      "version": "26.12.1",
-      "gitref": "refs/tags/26.12.1",
-      "url": "https://github.com/getsentry/self-hosted/releases/tag/26.12.1",
-      "creation_time": "2026-12-18T16:13:15Z"
+      "version": "26.12.2",
+      "gitref": "refs/tags/26.12.2",
+      "url": "https://github.com/getsentry/self-hosted/releases/tag/26.12.2",
+      "creation_time": "2026-12-23T11:30:59Z"
     },
     "simpleui": {
       "version": "3.2.0",
