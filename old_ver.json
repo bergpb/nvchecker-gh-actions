@@ -147,9 +147,9 @@
       "creation_time": "2026-12-20T08:11:47Z"
     },
     "fastapi": {
-      "version": "0.168.4",
-      "url": "https://pypi.org/project/fastapi/0.168.4/",
-      "creation_time": "2026-12-21T14:34:55.367802Z"
+      "version": "0.168.5",
+      "url": "https://pypi.org/project/fastapi/0.168.5/",
+      "creation_time": "2026-12-25T15:27:13.228230Z"
     },
     "fd": {
       "version": "v10.5.2",
@@ -384,10 +384,10 @@
       "creation_time": "2026-11-16T18:12:07Z"
     },
     "speedtest-tracker": {
-      "version": "v1.15.3",
-      "gitref": "refs/tags/v1.15.3",
-      "url": "https://github.com/alexjustesen/speedtest-tracker/releases/tag/v1.15.3",
-      "creation_time": "2026-11-30T22:00:11Z"
+      "version": "v1.16.0",
+      "gitref": "refs/tags/v1.16.0",
+      "url": "https://github.com/alexjustesen/speedtest-tracker/releases/tag/v1.16.0",
+      "creation_time": "2026-12-25T15:38:10Z"
     },
     "swarm-cronjob": {
       "version": "v1.16.1",
