@@ -106,10 +106,10 @@
       "creation_time": "2026-07-18T22:38:09.793038Z"
     },
     "bottom": {
-      "version": "0.15.0",
-      "gitref": "refs/tags/0.15.0",
-      "url": "https://github.com/ClementTsang/bottom/releases/tag/0.15.0",
-      "creation_time": "2026-11-01T01:51:14Z"
+      "version": "0.16.0",
+      "gitref": "refs/tags/0.16.0",
+      "url": "https://github.com/ClementTsang/bottom/releases/tag/0.16.0",
+      "creation_time": "2026-12-24T23:41:47Z"
     },
     "buildah": {
       "version": "v1.46.1",
@@ -354,10 +354,10 @@
       "creation_time": "2026-12-23T03:22:51Z"
     },
     "qBittorrent": {
-      "version": "release-5.3.1",
-      "gitref": "refs/tags/release-5.3.1",
-      "revision": "a9c7d3a041c82b86d54e11a80f9ad481a1d8756d",
-      "url": "https://github.com/qbittorrent/qBittorrent/releases/tag/release-5.3.1"
+      "version": "release-5.3.2",
+      "gitref": "refs/tags/release-5.3.2",
+      "revision": "e788851f44c177a2d6beffcbb50a235c23ca3be6",
+      "url": "https://github.com/qbittorrent/qBittorrent/releases/tag/release-5.3.2"
     },
     "semaphore": {
       "version": "v2.20.26",
