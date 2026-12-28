@@ -106,10 +106,10 @@
       "creation_time": "2026-07-18T22:38:09.793038Z"
     },
     "bottom": {
-      "version": "0.16.0",
-      "gitref": "refs/tags/0.16.0",
-      "url": "https://github.com/ClementTsang/bottom/releases/tag/0.16.0",
-      "creation_time": "2026-12-24T23:41:47Z"
+      "version": "0.16.1",
+      "gitref": "refs/tags/0.16.1",
+      "url": "https://github.com/ClementTsang/bottom/releases/tag/0.16.1",
+      "creation_time": "2026-12-25T21:36:59Z"
     },
     "buildah": {
       "version": "v1.46.1",
@@ -147,9 +147,9 @@
       "creation_time": "2026-12-20T08:11:47Z"
     },
     "fastapi": {
-      "version": "0.168.5",
-      "url": "https://pypi.org/project/fastapi/0.168.5/",
-      "creation_time": "2026-12-25T15:27:13.228230Z"
+      "version": "0.169.1",
+      "url": "https://pypi.org/project/fastapi/0.169.1/",
+      "creation_time": "2026-12-27T20:44:33.678511Z"
     },
     "fd": {
       "version": "v10.5.2",
@@ -175,10 +175,10 @@
       "creation_time": "2026-12-24T13:58:25Z"
     },
     "fzf": {
-      "version": "v0.76.0",
-      "gitref": "refs/tags/v0.76.0",
-      "url": "https://github.com/junegunn/fzf/releases/tag/v0.76.0",
-      "creation_time": "2026-12-14T13:05:08Z"
+      "version": "v0.77.0",
+      "gitref": "refs/tags/v0.77.0",
+      "url": "https://github.com/junegunn/fzf/releases/tag/v0.77.0",
+      "creation_time": "2026-12-26T15:57:30Z"
     },
     "gatus": {
       "version": "v5.38.0",
@@ -372,10 +372,10 @@
       "creation_time": "2026-12-23T11:30:59Z"
     },
     "simpleui": {
-      "version": "3.2.0",
-      "gitref": "refs/tags/3.2.0",
-      "url": "https://github.com/doctorhetfield-cmd/simpleui.koplugin/releases/tag/3.2.0",
-      "creation_time": "2026-12-10T16:33:43Z"
+      "version": "3.2.1",
+      "gitref": "refs/tags/3.2.1",
+      "url": "https://github.com/doctorhetfield-cmd/simpleui.koplugin/releases/tag/3.2.1",
+      "creation_time": "2026-12-27T12:04:30Z"
     },
     "skopeo": {
       "version": "v1.25.2",
@@ -384,10 +384,10 @@
       "creation_time": "2026-11-16T18:12:07Z"
     },
     "speedtest-tracker": {
-      "version": "v1.16.0",
-      "gitref": "refs/tags/v1.16.0",
-      "url": "https://github.com/alexjustesen/speedtest-tracker/releases/tag/v1.16.0",
-      "creation_time": "2026-12-25T15:38:10Z"
+      "version": "v1.17.0",
+      "gitref": "refs/tags/v1.17.0",
+      "url": "https://github.com/alexjustesen/speedtest-tracker/releases/tag/v1.17.0",
+      "creation_time": "2026-12-27T17:51:38Z"
     },
     "swarm-cronjob": {
       "version": "v1.16.1",
