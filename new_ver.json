@@ -147,9 +147,9 @@
       "creation_time": "2026-12-20T08:11:47Z"
     },
     "fastapi": {
-      "version": "0.169.1",
-      "url": "https://pypi.org/project/fastapi/0.169.1/",
-      "creation_time": "2026-12-27T20:44:33.678511Z"
+      "version": "0.170.3",
+      "url": "https://pypi.org/project/fastapi/0.170.3/",
+      "creation_time": "2026-12-29T15:49:27.020279Z"
     },
     "fd": {
       "version": "v10.5.2",
@@ -217,10 +217,10 @@
       "creation_time": "2026-12-19T20:25:00Z"
     },
     "home-assistant": {
-      "version": "2026.12.3",
-      "gitref": "refs/tags/2026.12.3",
-      "url": "https://github.com/home-assistant/core/releases/tag/2026.12.3",
-      "creation_time": "2026-12-19T21:13:25Z"
+      "version": "2026.12.4",
+      "gitref": "refs/tags/2026.12.4",
+      "url": "https://github.com/home-assistant/core/releases/tag/2026.12.4",
+      "creation_time": "2026-12-28T19:50:05Z"
     },
     "homepage": {
       "version": "v2.11.0",
@@ -384,10 +384,10 @@
       "creation_time": "2026-11-16T18:12:07Z"
     },
     "speedtest-tracker": {
-      "version": "v1.17.0",
-      "gitref": "refs/tags/v1.17.0",
-      "url": "https://github.com/alexjustesen/speedtest-tracker/releases/tag/v1.17.0",
-      "creation_time": "2026-12-27T17:51:38Z"
+      "version": "v1.18.0",
+      "gitref": "refs/tags/v1.18.0",
+      "url": "https://github.com/alexjustesen/speedtest-tracker/releases/tag/v1.18.0",
+      "creation_time": "2026-12-29T14:02:34Z"
     },
     "swarm-cronjob": {
       "version": "v1.16.1",
