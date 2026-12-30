@@ -83,10 +83,10 @@
       "creation_time": "2026-12-13T13:07:11Z"
     },
     "beszel": {
-      "version": "v0.21.2",
-      "gitref": "refs/tags/v0.21.2",
-      "url": "https://github.com/henrygd/beszel/releases/tag/v0.21.2",
-      "creation_time": "2026-11-12T18:44:44Z"
+      "version": "v0.22.0",
+      "gitref": "refs/tags/v0.22.0",
+      "url": "https://github.com/henrygd/beszel/releases/tag/v0.22.0",
+      "creation_time": "2026-12-29T17:03:23Z"
     },
     "bitwarden-desktop": {
       "version": "v2022.5.1",
@@ -147,9 +147,9 @@
       "creation_time": "2026-12-20T08:11:47Z"
     },
     "fastapi": {
-      "version": "0.170.3",
-      "url": "https://pypi.org/project/fastapi/0.170.3/",
-      "creation_time": "2026-12-29T15:49:27.020279Z"
+      "version": "0.170.6",
+      "url": "https://pypi.org/project/fastapi/0.170.6/",
+      "creation_time": "2026-12-30T12:48:06.479983Z"
     },
     "fd": {
       "version": "v10.5.2",
@@ -348,10 +348,10 @@
       "creation_time": "2026-11-19T20:29:54Z"
     },
     "pulumi": {
-      "version": "v3.283.0",
-      "gitref": "refs/tags/v3.283.0",
-      "url": "https://github.com/pulumi/pulumi/releases/tag/v3.283.0",
-      "creation_time": "2026-12-23T03:22:51Z"
+      "version": "v3.284.0",
+      "gitref": "refs/tags/v3.284.0",
+      "url": "https://github.com/pulumi/pulumi/releases/tag/v3.284.0",
+      "creation_time": "2026-12-30T03:10:54Z"
     },
     "qBittorrent": {
       "version": "release-5.3.2",
@@ -384,10 +384,10 @@
       "creation_time": "2026-11-16T18:12:07Z"
     },
     "speedtest-tracker": {
-      "version": "v1.18.0",
-      "gitref": "refs/tags/v1.18.0",
-      "url": "https://github.com/alexjustesen/speedtest-tracker/releases/tag/v1.18.0",
-      "creation_time": "2026-12-29T14:02:34Z"
+      "version": "v1.19.0",
+      "gitref": "refs/tags/v1.19.0",
+      "url": "https://github.com/alexjustesen/speedtest-tracker/releases/tag/v1.19.0",
+      "creation_time": "2026-12-30T13:23:19Z"
     },
     "swarm-cronjob": {
       "version": "v1.16.1",
